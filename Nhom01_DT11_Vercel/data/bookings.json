@@ -1,0 +1,302 @@
+[
+    {
+        "ma_dat": "DP001",
+        "ma_phong": "P001",
+        "ten_khach": "Khach hang 01",
+        "sdt": "0912345678",
+        "ngay_nhan": "2026-12-01",
+        "ngay_tra": "2026-12-03",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP002",
+        "ma_phong": "P002",
+        "ten_khach": "Khach hang 02",
+        "sdt": "0912345815",
+        "ngay_nhan": "2026-12-03",
+        "ngay_tra": "2026-12-05",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP003",
+        "ma_phong": "P003",
+        "ten_khach": "Khach hang 03",
+        "sdt": "0912345952",
+        "ngay_nhan": "2026-12-05",
+        "ngay_tra": "2026-12-07",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP004",
+        "ma_phong": "P004",
+        "ten_khach": "Khach hang 04",
+        "sdt": "0912346089",
+        "ngay_nhan": "2026-12-07",
+        "ngay_tra": "2026-12-09",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP005",
+        "ma_phong": "P005",
+        "ten_khach": "Khach hang 05",
+        "sdt": "0912346226",
+        "ngay_nhan": "2026-12-09",
+        "ngay_tra": "2026-12-11",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP006",
+        "ma_phong": "P006",
+        "ten_khach": "Khach hang 06",
+        "sdt": "0912346363",
+        "ngay_nhan": "2026-12-01",
+        "ngay_tra": "2026-12-03",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP007",
+        "ma_phong": "P007",
+        "ten_khach": "Khach hang 07",
+        "sdt": "0912346500",
+        "ngay_nhan": "2026-12-03",
+        "ngay_tra": "2026-12-05",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP008",
+        "ma_phong": "P008",
+        "ten_khach": "Khach hang 08",
+        "sdt": "0912346637",
+        "ngay_nhan": "2026-12-05",
+        "ngay_tra": "2026-12-07",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP009",
+        "ma_phong": "P009",
+        "ten_khach": "Khach hang 09",
+        "sdt": "0912346774",
+        "ngay_nhan": "2026-12-07",
+        "ngay_tra": "2026-12-09",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP010",
+        "ma_phong": "P010",
+        "ten_khach": "Khach hang 10",
+        "sdt": "0912346911",
+        "ngay_nhan": "2026-12-09",
+        "ngay_tra": "2026-12-11",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP011",
+        "ma_phong": "P011",
+        "ten_khach": "Khach hang 11",
+        "sdt": "0912347048",
+        "ngay_nhan": "2026-12-01",
+        "ngay_tra": "2026-12-03",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP012",
+        "ma_phong": "P012",
+        "ten_khach": "Khach hang 12",
+        "sdt": "0912347185",
+        "ngay_nhan": "2026-12-03",
+        "ngay_tra": "2026-12-05",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP013",
+        "ma_phong": "P013",
+        "ten_khach": "Khach hang 13",
+        "sdt": "0912347322",
+        "ngay_nhan": "2026-12-05",
+        "ngay_tra": "2026-12-07",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP014",
+        "ma_phong": "P014",
+        "ten_khach": "Khach hang 14",
+        "sdt": "0912347459",
+        "ngay_nhan": "2026-12-07",
+        "ngay_tra": "2026-12-09",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP015",
+        "ma_phong": "P015",
+        "ten_khach": "Khach hang 15",
+        "sdt": "0912347596",
+        "ngay_nhan": "2026-12-09",
+        "ngay_tra": "2026-12-11",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP016",
+        "ma_phong": "P001",
+        "ten_khach": "Khach hang 16",
+        "sdt": "0912347733",
+        "ngay_nhan": "2026-12-11",
+        "ngay_tra": "2026-12-13",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP017",
+        "ma_phong": "P002",
+        "ten_khach": "Khach hang 17",
+        "sdt": "0912347870",
+        "ngay_nhan": "2026-12-13",
+        "ngay_tra": "2026-12-15",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP018",
+        "ma_phong": "P003",
+        "ten_khach": "Khach hang 18",
+        "sdt": "0912348007",
+        "ngay_nhan": "2026-12-15",
+        "ngay_tra": "2026-12-17",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP019",
+        "ma_phong": "P004",
+        "ten_khach": "Khach hang 19",
+        "sdt": "0912348144",
+        "ngay_nhan": "2026-12-17",
+        "ngay_tra": "2026-12-19",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP020",
+        "ma_phong": "P005",
+        "ten_khach": "Khach hang 20",
+        "sdt": "0912348281",
+        "ngay_nhan": "2026-12-19",
+        "ngay_tra": "2026-12-21",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP021",
+        "ma_phong": "P006",
+        "ten_khach": "Khach hang 21",
+        "sdt": "0912348418",
+        "ngay_nhan": "2026-12-11",
+        "ngay_tra": "2026-12-13",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP022",
+        "ma_phong": "P007",
+        "ten_khach": "Khach hang 22",
+        "sdt": "0912348555",
+        "ngay_nhan": "2026-12-13",
+        "ngay_tra": "2026-12-15",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP023",
+        "ma_phong": "P008",
+        "ten_khach": "Khach hang 23",
+        "sdt": "0912348692",
+        "ngay_nhan": "2026-12-15",
+        "ngay_tra": "2026-12-17",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP024",
+        "ma_phong": "P009",
+        "ten_khach": "Khach hang 24",
+        "sdt": "0912348829",
+        "ngay_nhan": "2026-12-17",
+        "ngay_tra": "2026-12-19",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP025",
+        "ma_phong": "P010",
+        "ten_khach": "Khach hang 25",
+        "sdt": "0912348966",
+        "ngay_nhan": "2026-12-19",
+        "ngay_tra": "2026-12-21",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP026",
+        "ma_phong": "P011",
+        "ten_khach": "Khach hang 26",
+        "sdt": "0912349103",
+        "ngay_nhan": "2026-12-11",
+        "ngay_tra": "2026-12-13",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP027",
+        "ma_phong": "P012",
+        "ten_khach": "Khach hang 27",
+        "sdt": "0912349240",
+        "ngay_nhan": "2026-12-13",
+        "ngay_tra": "2026-12-15",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP028",
+        "ma_phong": "P013",
+        "ten_khach": "Khach hang 28",
+        "sdt": "0912349377",
+        "ngay_nhan": "2026-12-15",
+        "ngay_tra": "2026-12-17",
+        "so_khach": 1,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP029",
+        "ma_phong": "P014",
+        "ten_khach": "Khach hang 29",
+        "sdt": "0912349514",
+        "ngay_nhan": "2026-12-17",
+        "ngay_tra": "2026-12-19",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    },
+    {
+        "ma_dat": "DP030",
+        "ma_phong": "P015",
+        "ten_khach": "Khach hang 30",
+        "sdt": "0912349651",
+        "ngay_nhan": "2026-12-19",
+        "ngay_tra": "2026-12-21",
+        "so_khach": 2,
+        "trang_thai": "da_dat"
+    }
+]

@@ -1,0 +1,122 @@
+[
+    {
+        "ma_phong": "P001",
+        "so_phong": "101",
+        "loai": "don",
+        "suc_chua": 2,
+        "gia_dem": 350000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P002",
+        "so_phong": "102",
+        "loai": "doi",
+        "suc_chua": 4,
+        "gia_dem": 550000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P003",
+        "so_phong": "103",
+        "loai": "vip",
+        "suc_chua": 5,
+        "gia_dem": 900000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P004",
+        "so_phong": "104",
+        "loai": "don",
+        "suc_chua": 2,
+        "gia_dem": 350000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P005",
+        "so_phong": "105",
+        "loai": "doi",
+        "suc_chua": 4,
+        "gia_dem": 550000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P006",
+        "so_phong": "106",
+        "loai": "vip",
+        "suc_chua": 5,
+        "gia_dem": 900000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P007",
+        "so_phong": "107",
+        "loai": "don",
+        "suc_chua": 2,
+        "gia_dem": 350000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P008",
+        "so_phong": "108",
+        "loai": "doi",
+        "suc_chua": 4,
+        "gia_dem": 550000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P009",
+        "so_phong": "109",
+        "loai": "vip",
+        "suc_chua": 5,
+        "gia_dem": 900000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P010",
+        "so_phong": "110",
+        "loai": "don",
+        "suc_chua": 2,
+        "gia_dem": 350000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P011",
+        "so_phong": "111",
+        "loai": "doi",
+        "suc_chua": 4,
+        "gia_dem": 550000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P012",
+        "so_phong": "112",
+        "loai": "vip",
+        "suc_chua": 5,
+        "gia_dem": 900000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P013",
+        "so_phong": "113",
+        "loai": "don",
+        "suc_chua": 2,
+        "gia_dem": 350000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P014",
+        "so_phong": "114",
+        "loai": "doi",
+        "suc_chua": 4,
+        "gia_dem": 550000,
+        "trang_thai": "san_sang"
+    },
+    {
+        "ma_phong": "P015",
+        "so_phong": "115",
+        "loai": "vip",
+        "suc_chua": 5,
+        "gia_dem": 900000,
+        "trang_thai": "san_sang"
+    }
+]
